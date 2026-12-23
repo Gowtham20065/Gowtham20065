@@ -2,7 +2,7 @@
 
 Integrated M.Tech Software Engineering student at VIT-AP University (CGPA 8.55, graduating June 2027).  
 Specializing in high-performance Backend Microservices, Distributed Systems, and Deterministic AI/RAG Pipelines.  
-National Rank 132 / 85,000+ (99.85 percentile) in Naukri Campus Young Turks 2026 • Seeking a paid 6-month SDE / Backend / AI/ML internship.
+ • Seeking a paid 6-month SDE / Backend / AI/ML internship.
 
 ---
 
